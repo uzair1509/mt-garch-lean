@@ -23,3 +23,13 @@ This is the identity behind the latent likelihood in my `mtgarch` package.
    `∫ x² φ = [-x φ]_a^∞ + ∫ φ = a φ(a) + (1 - Φ a)`.
 3. Needed facts: `φ`, `x φ` and `x² φ` are integrable on `Ioi a`; `x φ x → 0` as
    `x → ∞`; `∫ φ = 1` over ℝ, so `∫ over Ioi a = 1 - Φ a`.
+
+## How to check
+
+```
+lake exe cache get
+lake build
+```
+
+`#print axioms MtGarchLean.integral_Ioi_sq_mul_phi` shows only `propext`, `Classical.choice`
+and `Quot.sound`.
