@@ -1,0 +1,10 @@
+name = "mt_garch_lean"
+defaultTargets = ["MtGarchLean"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "8accc04827c389e678c3ef83e623b402e7480394"
+
+[[lean_lib]]
+name = "MtGarchLean"
